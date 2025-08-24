@@ -1,0 +1,1 @@
+ D:\\SETEC\ Lesson\\Year\ 4\\Semester\ 1\\Mobile\ App\\Mid\ term\\pos\\.dart_tool\\flutter_build\\f3f68565b82c9de5c16cb8d014bf2d3f\\native_assets.json: 
